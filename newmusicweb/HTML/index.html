@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Music Item</title>
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<link rel="stylesheet" href="css/normalize.css">
+	<link rel="stylesheet" href="css/style.css">
+	<link rel="stylesheet" href="css/featherlight.min.css">
+	<link href='https://fonts.googleapis.com/css?family=Arimo:400,700' rel='stylesheet' type='text/css'>
+
+	<script src="http://code.jquery.com/jquery-latest.min.js"></script>
+	<script type="text/javascript" src="js/featherlight.min.js"></script>
+
+</head>
+
+<body>
+	<header id="top">
+		<div class="wrapper">
+			<h1 class="logo"><a href="#">Chase</a></h1>
+			<nav>
+				<ul id="navigation">
+					<li><a class="nav-cta">pinkpoint</a></li>
+				</ul>
+			</nav>
+		</div>
+	</header>
+	<section id="banner"><a name="home"></a>
+		<div class="wrapper">
+			<h2>我思故我在</h2>
+			<p class="subtitle">Definitio fit per genus proximum et differentiam specificam</p>
+			<div class="buttons">
+				<audio id="bgMusic" src="./music/舒缓钢琴曲.mp3"></audio>
+				<a href="#" class="button-1" onclick="playAudio(event)">听</a>
+				<a href="#" class="button-2" onclick="pauseAudio(event)">我</a>
+			</div>
+		</div>
+	</section>
+	<script>
+		function playAudio(e) {
+			e.preventDefault()
+			bgMusic.play()
+		}
+		function pauseAudio(e) {
+			e.preventDefault()
+			bgMusic.pause()
+		}
+	</script>
+
+	<footer>
+		<div class="wrapper">
+
+			<div class="footer-left">
+				<p class="copyright">2026 6-4 this is bo </p>
+
+			</div>
+			<div class="footer-right">
+
+			</div>
+			<div class="clear"></div>
+		</div>
+	</footer>
+</body>
+
+</html>
